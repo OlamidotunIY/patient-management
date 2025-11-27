@@ -1,0 +1,13 @@
+### GET request to create patient
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "name": "Iyanda Kolapo",
+  "email": "olamidotun54@gmail.com",
+  "address": "Oloya street, apete",
+  "dateOfBirth": "1999-07-25",
+  "registeredDate": "2025-10-15"
+}
+
+###
